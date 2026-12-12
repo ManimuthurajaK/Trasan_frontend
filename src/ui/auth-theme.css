@@ -1,0 +1,28 @@
+/* Keep the sign-in layout while using Trasan's navy, blue, cyan and yellow palette. */
+.auth-page-dark{background:radial-gradient(ellipse at 50% 0%,#dbe8ff 0%,#f4f7fc 64%);color:#101f55}
+.auth-card-dark{background:linear-gradient(145deg,#101f55,#0a347d);border-color:#2455a2;box-shadow:0 22px 70px #073b9c24;color:#fff}
+.auth-logo-dark{box-shadow:0 0 20px #00cfff3b}
+.auth-subtitle{color:#d3e2ff}
+.auth-card-dark label{color:#e6efff}
+.auth-password-label>a,.auth-links-dark a{color:#ffd900}
+.auth-input{border-color:#3c5d99;background:#091a40;color:#00cfff}
+.auth-input:focus-within{border-color:#00cfff;box-shadow:0 0 0 2px #00cfff30}
+.auth-card-dark .auth-input input{min-width:0;height:100%;margin:0;padding:0;border:0;border-radius:0;outline:0;background:transparent;color:#fff;font-size:12px;box-shadow:none}
+.auth-card-dark .auth-input{--auth-input-fill:#091a40;background:var(--auth-input-fill)}
+.candidate-login .auth-input{--auth-input-fill:#2c3e5b}
+.auth-card-dark .auth-input input,
+.auth-card-dark .auth-input input:-webkit-autofill,
+.auth-card-dark .auth-input input:-webkit-autofill:hover,
+.auth-card-dark .auth-input input:-webkit-autofill:focus{background:var(--auth-input-fill)!important;background-color:var(--auth-input-fill)!important;-webkit-box-shadow:0 0 0 1000px var(--auth-input-fill) inset!important;box-shadow:0 0 0 1000px var(--auth-input-fill) inset!important;-webkit-text-fill-color:#fff!important;caret-color:#fff}
+.auth-input input::placeholder{color:#a9bad8}
+.auth-submit{background:linear-gradient(100deg,#ffe347,#ffd000);box-shadow:0 10px 28px #ffd90030;color:#101f55}
+.auth-submit:hover:not(:disabled){filter:brightness(1.04);transform:translateY(-1px)}
+.auth-links-dark{color:#d3e2ff}
+.auth-role-note{color:#b3c8ec}
+.auth-card-dark>label:not(.auth-password-label)>input{color:#fff;background:#091a40;border:1px solid #3c5d99;outline:0}
+.auth-card-dark>label:not(.auth-password-label)>input:focus{border-color:#00cfff;outline:2px solid #00cfff30}
+.auth-home-link{display:inline-block;margin-bottom:15px;color:#d3e2ff;font-size:11px;font-weight:700}
+.auth-home-link:hover{color:#fff}
+.auth-forgot-link{padding:0;border:0;background:none;color:#ffd900;font:inherit;font-size:11px;cursor:pointer}
+.auth-forgot-link:hover{text-decoration:underline}
+.auth-submit-link{display:grid;place-items:center}

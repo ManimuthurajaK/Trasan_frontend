@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 550" role="img" aria-labelledby="title">
+  <title id="title">Trasan IT Solutions</title>
+  <defs><linearGradient id="cyan" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#00cfe7"/><stop offset="1" stop-color="#0878ad"/></linearGradient><linearGradient id="mark" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#073260"/><stop offset=".48" stop-color="#00a9c7"/><stop offset="1" stop-color="#102453"/></linearGradient></defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M164 58h310l-31 43H327v88l-40 32v-120H133z" fill="url(#mark)" stroke="#fff" stroke-width="2"/>
+    <path d="M164 58h310l-31 43H327v88" stroke="url(#cyan)" stroke-width="8"/>
+    <path d="M431 131H300c-67 0-108 32-108 77 0 37 27 59 82 76l99 31c43 13 64 33 64 62 0 36-33 59-87 59H170l28-42h150c27 0 43-8 43-22 0-12-10-20-33-27l-102-32c-72-23-109-57-109-105 0-70 62-117 154-117h130z" fill="url(#mark)" stroke="#fff" stroke-width="2"/>
+    <path d="M431 131H300c-67 0-108 32-108 77 0 37 27 59 82 76l99 31c43 13 64 33 64 62 0 36-33 59-87 59H170" stroke="url(#cyan)" stroke-width="10"/>
+    <path d="M341 187v65l56-54h37c57 0 89 33 89 76 0 31-17 55-44 68l71 98h-57l-96-134h39c30 0 47-11 47-31 0-22-18-35-48-35h-57l-37 37v165h-47V210z" fill="url(#mark)" stroke="#fff" stroke-width="2"/>
+    <path d="M341 187v65l56-54h37c57 0 89 33 89 76 0 31-17 55-44 68l71 98" stroke="url(#cyan)" stroke-width="9"/>
+    <path d="M177 58h45m192 0h45M327 101v30m-72 134h34m-83 171h43m129-107 21 29" stroke="#00cfe7" stroke-width="8"/>
+    <circle cx="178" cy="58" r="10" fill="#00cfe7"/><circle cx="459" cy="58" r="10" fill="#00cfe7"/><circle cx="327" cy="101" r="9" fill="#00cfe7"/>
+  </g>
+  <text x="320" y="501" text-anchor="middle" fill="#ffffff" font-family="Manrope,Arial,sans-serif" font-size="55" font-weight="800" letter-spacing="8">TRASAN</text>
+  <text x="320" y="530" text-anchor="middle" fill="#63eaff" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="7">IT SOLUTIONS</text>
+</svg>
