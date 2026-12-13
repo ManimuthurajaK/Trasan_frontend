@@ -26,3 +26,9 @@
 .auth-forgot-link{padding:0;border:0;background:none;color:#ffd900;font:inherit;font-size:11px;cursor:pointer}
 .auth-forgot-link:hover{text-decoration:underline}
 .auth-submit-link{display:grid;place-items:center}
+
+
+.auth-card-dark .auth-password-label{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:12px;row-gap:8px}
+.auth-card-dark .auth-password-label>.auth-input{grid-column:1/-1;width:100%;margin-top:0}
+.auth-card-dark .auth-password-label>.auth-forgot-link{justify-self:end;margin:0;white-space:nowrap}
+@media(max-width:420px){.auth-card-dark .auth-password-label{column-gap:8px}.auth-card-dark .auth-password-label>.auth-forgot-link{font-size:12px}}
